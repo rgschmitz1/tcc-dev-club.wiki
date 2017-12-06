@@ -1,1 +1,2 @@
-Welcome to the tcc-dev-club wiki!
+# Welcome to the TCC Dev Club wiki!
+Join the general chat room here: [https://gitter.im/TCC-Dev-Club/Lobby](https://gitter.im/TCC-Dev-Club/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
