@@ -3,4 +3,10 @@ Git tutorials:
 * [Github Desktop (GUI)](https://www.youtube.com/watch?v=kFix7UDJ7LA)
 
 Gitter (chat room):
-[TCC Dev Club/Lobby](https://gitter.im/TCC-Dev-Club/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
+* [TCC Dev Club/Lobby](https://gitter.im/TCC-Dev-Club/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
+
+Stack Overflow (useful for any and all programming related how-to questions):
+* [https://stackoverflow.com/](https://stackoverflow.com/)
+
+Markdown Editor:
+* [https://stackedit.io/editor](https://stackedit.io/editor)
