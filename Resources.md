@@ -1,6 +1,7 @@
-Student Discounts:
-* [GitHub Education](https://education.github.com/)
-* [AWS Educate](https://aws.amazon.com/education/awseducate/)
+cloud IDE (web based integrated development environment):
+* [https://codeanywhere.com/](https://codeanywhere.com/)
+* [https://codetasty.com/](https://codetasty.com/)
+* [https://www.eclipse.org/che/getting-started/cloud/](https://www.eclipse.org/che/getting-started/cloud/)
 
 Git Tutorials:
 * [terminal](https://try.github.io/levels/1/challenges/1)
@@ -15,6 +16,10 @@ Stack Overflow (useful for any and all programming related how-to questions):
 
 Curated Programming Resources:
 * [https://github.com/Michael0x2a/curated-programming-resources/blob/master/resources.md](https://github.com/Michael0x2a/curated-programming-resources/blob/master/resources.md)
+
+Student Discounts:
+* [GitHub Education](https://education.github.com/)
+* [AWS Educate](https://aws.amazon.com/education/awseducate/)
 
 Markdown Editor:
 * [https://stackedit.io/editor](https://stackedit.io/editor)
