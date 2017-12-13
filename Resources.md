@@ -1,3 +1,7 @@
+Student Discounts:
+* [GitHub Education](https://education.github.com/)
+* [AWS Educate](https://aws.amazon.com/education/awseducate/)
+
 Git Tutorials:
 * [terminal](https://try.github.io/levels/1/challenges/1)
 * [Github Desktop (GUI)](https://www.youtube.com/watch?v=kFix7UDJ7LA)
@@ -7,10 +11,10 @@ Chat Rooms (these are connected via sameroom.io):
 * [Slack - TCC Dev Club](https://join.slack.com/t/tcc-devclub/shared_invite/enQtMjg0NDAzNzcxOTU1LWJiOWEwNDU3OThhOGE5NzQ2NTc2YjI2MmQzZmU4MjBiZWRmNGU4MTU4ZWY1NDMyMjAzZGEwNGNhNTZjMDNlNDI)
 
 Stack Overflow (useful for any and all programming related how-to questions):
-* [https://stackoverflow.com/](https://stackoverflow.com/)
-
-Markdown Editor:
-* [https://stackedit.io/editor](https://stackedit.io/editor)
+* [https://stackoverflow.com](https://stackoverflow.com)
 
 Curated Programming Resources:
 * [https://github.com/Michael0x2a/curated-programming-resources/blob/master/resources.md](https://github.com/Michael0x2a/curated-programming-resources/blob/master/resources.md)
+
+Markdown Editor:
+* [https://stackedit.io/editor](https://stackedit.io/editor)
