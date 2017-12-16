@@ -1,3 +1,7 @@
+ssh (Secure Shell):
+* [PuTTY (ssh client)](http://www.putty.org/)
+* [SSH protocol info](https://www.ssh.com/ssh/protocol/)
+
 cloud IDE (web based integrated development environment):
 * [https://codeanywhere.com/](https://codeanywhere.com/)
 * [https://codetasty.com/](https://codetasty.com/)
@@ -19,6 +23,7 @@ Curated Programming Resources:
 
 Student Discounts:
 * [GitHub Education](https://education.github.com/)
+* [BitBucket Education](https://bitbucket.org/product/education)
 * [AWS Educate](https://aws.amazon.com/education/awseducate/)
 
 Markdown Editor:
