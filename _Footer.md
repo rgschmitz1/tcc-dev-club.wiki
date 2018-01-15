@@ -1,1 +1,1 @@
-include constitution and bylaws here?
+[TCC Dev Club Constitution & Bylaws](https://docs.google.com/document/d/1F5T0WMNKNFD5wT4rYAFjQRDTpDXaEhuJQlTYyIjNgXA/edit?usp=sharing)
