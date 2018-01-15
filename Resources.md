@@ -1,3 +1,4 @@
+## Tools
 ssh (Secure Shell):
 * [PuTTY (ssh client)](http://www.putty.org/)
 * [SSH protocol info](https://www.ssh.com/ssh/protocol/)
@@ -15,16 +16,17 @@ Chat Rooms (these are connected via sameroom.io):
 * [Gitter - TCC Dev Club/Lobby](https://gitter.im/TCC-Dev-Club/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
 * [Slack - TCC Dev Club](https://join.slack.com/t/tcc-devclub/shared_invite/enQtMjg0NDAzNzcxOTU1LWJiOWEwNDU3OThhOGE5NzQ2NTc2YjI2MmQzZmU4MjBiZWRmNGU4MTU4ZWY1NDMyMjAzZGEwNGNhNTZjMDNlNDI)
 
+Markdown Editor:
+* [https://stackedit.io/editor](https://stackedit.io/editor)
+
+## Programming Help
 Stack Overflow (useful for any and all programming related how-to questions):
 * [https://stackoverflow.com](https://stackoverflow.com)
 
 Curated Programming Resources:
 * [https://github.com/Michael0x2a/curated-programming-resources/blob/master/resources.md](https://github.com/Michael0x2a/curated-programming-resources/blob/master/resources.md)
 
-Student Discounts:
+## Student Discounts
 * [GitHub Education](https://education.github.com/)
 * [BitBucket Education](https://bitbucket.org/product/education)
 * [AWS Educate](https://aws.amazon.com/education/awseducate/)
-
-Markdown Editor:
-* [https://stackedit.io/editor](https://stackedit.io/editor)
