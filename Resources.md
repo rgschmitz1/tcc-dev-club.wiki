@@ -24,9 +24,6 @@ Markdown Editor:
 Stack Overflow (useful for any and all programming related how-to questions):
 * [https://stackoverflow.com](https://stackoverflow.com)
 
-Curated Programming Resources:
-* [https://github.com/Michael0x2a/curated-programming-resources/blob/master/resources.md](https://github.com/Michael0x2a/curated-programming-resources/blob/master/resources.md)
-
 ## Student Discounts
 * [GitHub Education](https://education.github.com/)
 * [BitBucket Education](https://bitbucket.org/product/education)
