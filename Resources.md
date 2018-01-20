@@ -3,6 +3,11 @@ ssh (Secure Shell):
 * [PuTTY (ssh client)](http://www.putty.org/)
 * [SSH protocol info](https://www.ssh.com/ssh/protocol/)
 
+Windows based C IDE
+* [Apple/Mac based IDE](https://developer.apple.com/xcode/)
+* [CLion: A Cross-Platform IDE for C and C++](https://www.jetbrains.com/clion/)
+* [Free IDE and Developer Tools](https://www.visualstudio.com/vs/community/)
+
 cloud IDE (web based integrated development environment):
 * [https://codeanywhere.com/](https://codeanywhere.com/)
 * [https://codetasty.com/](https://codetasty.com/)
