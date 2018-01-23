@@ -11,6 +11,9 @@ Windows & Apple based C IDE
 * [CLion: A Cross-Platform IDE for C and C++](https://www.jetbrains.com/clion/)
 * [Free IDE and Developer Tools](https://www.visualstudio.com/vs/community/)
 
+MinGW (A native Windows port of the GNU Compiler Collection (GCC))
+* [https://sourceforge.net/projects/mingw/](https://sourceforge.net/projects/mingw/)
+
 cloud IDE (web based integrated development environment):
 * [https://codeanywhere.com/](https://codeanywhere.com/)
 * [https://codetasty.com/](https://codetasty.com/)
