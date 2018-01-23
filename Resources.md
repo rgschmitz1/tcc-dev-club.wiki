@@ -1,4 +1,7 @@
 ## Tools
+GitHub Desktop:
+* [https://desktop.github.com/](https://desktop.github.com/)
+
 ssh (Secure Shell):
 * [PuTTY (ssh client)](http://www.putty.org/)
 * [SSH protocol info](https://www.ssh.com/ssh/protocol/)
