@@ -8,7 +8,6 @@ ssh (Secure Shell):
 
 Windows & Apple based C IDE
 * [Eclipse IDE for C/C++ Developers](https://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/keplersr2)
-* [Apple/Mac based IDE](https://developer.apple.com/xcode/)
 * [CLion: A Cross-Platform IDE for C and C++](https://www.jetbrains.com/clion/)
 * [https://www.visualstudio.com/vs/community/](https://www.visualstudio.com/vs/community/)
 
