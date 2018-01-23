@@ -7,9 +7,10 @@ ssh (Secure Shell):
 * [SSH protocol info](https://www.ssh.com/ssh/protocol/)
 
 Windows & Apple based C IDE
+* [Eclipse IDE for C/C++ Developers](https://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/keplersr2)
 * [Apple/Mac based IDE](https://developer.apple.com/xcode/)
 * [CLion: A Cross-Platform IDE for C and C++](https://www.jetbrains.com/clion/)
-* [Free IDE and Developer Tools](https://www.visualstudio.com/vs/community/)
+* [https://www.visualstudio.com/vs/community/](https://www.visualstudio.com/vs/community/)
 
 MinGW (A native Windows port of the GNU Compiler Collection (GCC))
 * [https://sourceforge.net/projects/mingw/](https://sourceforge.net/projects/mingw/)
