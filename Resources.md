@@ -1,4 +1,8 @@
 ## Tools
+Python:<br>
+**NOTE:** When installing, select the option to add python and pip to PATH
+* [python-3.6.4-amd64.exe](https://www.python.org/ftp/python/3.6.4/python-3.6.4-amd64.exe)
+
 GitHub Desktop:
 * [https://desktop.github.com/](https://desktop.github.com/)
 
