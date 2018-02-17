@@ -1,6 +1,6 @@
 ## Tools
 ### Python
-**NOTE:** Install the 64-bit version of python. When installing, select the option to add python and pip to PATH.
+>**NOTE:** Install the 64-bit version of python. When installing, select the option to add python and pip to PATH.
 * [python-3.6.4-amd64.exe](https://www.python.org/ftp/python/3.6.4/python-3.6.4-amd64.exe)
 
 ### GitHub Desktop
