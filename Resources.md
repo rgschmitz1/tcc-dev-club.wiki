@@ -6,6 +6,16 @@
 ### GitHub Desktop:
 * [https://desktop.github.com/](https://desktop.github.com/)
 
+### Useful Python Libraries for Scientific/Mathematical Programming
+* [SciPy](https://www.scipy.org/)
+* [NumPy](http://www.numpy.org/)
+* [MatPlotLib](https://matplotlib.org/)
+
+### Software/Dev Tools that could be useful on CV project (used with or instead of tensorflow, just to show what's out there)
+* [OpenCV](https://opencv.org/)
+* [Keras](https://keras.io/)
+* [SciKit-Learn](http://scikit-learn.org/stable/index.html)
+
 ### ssh (Secure Shell):
 * [PuTTY (ssh client)](http://www.putty.org/)
 * [SSH protocol info](https://www.ssh.com/ssh/protocol/)
