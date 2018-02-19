@@ -1,2 +1,1 @@
-**Welcome to the TCC Development Club Wiki!**<br>
-[![Compiling](https://imgs.xkcd.com/comics/compiling.png)](https://xkcd.com)
+Club code and wiki has been moved to a new location, https://github.com/tcc-dev-club/projects
