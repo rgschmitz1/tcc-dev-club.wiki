@@ -1,1 +1,1 @@
-Club code and wiki has been moved to a new location, https://github.com/tcc-dev-club/projects
+Club code and wiki has been moved to a new location, https://github.com/tcc-dev-club/projects/wiki
